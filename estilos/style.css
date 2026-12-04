@@ -23,6 +23,15 @@
   --fundo-card: #ffffff;
 }
 
+body.escuro {
+  --fundo-principal: #0B1120; /* 0B1120 */
+  --texto: #e0e0e0;
+  --texto-inverso: #333333;
+  --destaque: #60A5FA; /* 60A5FA */
+  --destaque-inverso: #94A3B8;
+  --fundo-card: #131C31; /* 131C31 */
+} 
+
 body {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   line-height: 1.5em;
